@@ -61,6 +61,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983334272",
+      "date": "2026-11-21",
+      "compte": "courant",
+      "description": "Super u",
+      "montant": 5.6,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983193510",
       "date": "2026-11-20",
       "compte": "courant",
@@ -1247,13 +1257,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795983334272",
-      "date": "2026-11-21",
+      "id": "1795983355436",
+      "date": "2026-11-26",
       "compte": "courant",
-      "description": "Super u",
-      "montant": 5.6,
+      "description": "Salaire",
+      "montant": 100,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
