@@ -71,6 +71,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983994100",
+      "date": "2026-11-27",
+      "compte": "courant",
+      "description": "Cadeau May",
+      "montant": 54.99,
+      "categorie": "🛍️ Shopping",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983355436",
       "date": "2026-11-26",
       "compte": "courant",
@@ -1357,13 +1367,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795983994100",
-      "date": "2026-11-27",
+      "id": "1795984020181",
+      "date": "2026-11-29",
       "compte": "courant",
-      "description": "Cadeau May",
+      "description": "Remboursement Maman Cadeau May",
       "montant": 54.99,
       "categorie": "🛍️ Shopping",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
