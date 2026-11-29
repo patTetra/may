@@ -41,6 +41,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795010898334",
+      "date": "2026-11-17",
+      "compte": "courant",
+      "description": "Lidl",
+      "montant": 4.33,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795010839168",
       "date": "2026-11-16",
       "compte": "courant",
@@ -1157,13 +1167,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795010898334",
-      "date": "2026-11-17",
+      "id": "1795983193510",
+      "date": "2026-11-29",
       "compte": "courant",
-      "description": "Lidl",
-      "montant": 4.33,
+      "description": "maman ",
+      "montant": 5,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
