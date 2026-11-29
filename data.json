@@ -11,6 +11,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983390069",
+      "date": "2026-11-27",
+      "compte": "courant",
+      "description": "super u",
+      "montant": 13.83,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983355436",
       "date": "2026-11-26",
       "compte": "courant",
@@ -1277,11 +1287,11 @@
       "isPrevision": false
     },
     {
-      "id": "1795983390069",
+      "id": "1795983417088",
       "date": "2026-11-27",
       "compte": "courant",
-      "description": "super u",
-      "montant": 13.83,
+      "description": "amende voiture ",
+      "montant": 45,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
