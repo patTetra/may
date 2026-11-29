@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983490185",
+      "date": "2026-11-29",
+      "compte": "courant",
+      "description": "Flavie",
+      "montant": 4.05,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983435375",
       "date": "2026-11-28",
       "compte": "courant",
@@ -1327,11 +1337,11 @@
       "isPrevision": false
     },
     {
-      "id": "1795983490185",
-      "date": "2026-11-29",
-      "compte": "courant",
-      "description": "Flavie",
-      "montant": 4.05,
+      "id": "1795983564246",
+      "date": "2026-11-21",
+      "compte": "livret",
+      "description": "Sur carte",
+      "montant": 100,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
