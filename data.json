@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983273655",
+      "date": "2026-11-21",
+      "compte": "courant",
+      "description": "Salaire",
+      "montant": 100,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983193510",
       "date": "2026-11-20",
       "compte": "courant",
@@ -1207,13 +1217,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795983273655",
+      "id": "1795983288436",
       "date": "2026-11-21",
       "compte": "courant",
-      "description": "Salaire",
-      "montant": 100,
+      "description": "assurance voiture ",
+      "montant": 60,
       "categorie": "📦 Autre",
-      "type": "credit",
+      "type": "debit",
       "isPrevision": false
     }
   ]
