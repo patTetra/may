@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1795983457029",
+      "date": "2026-11-29",
+      "compte": "courant",
+      "description": "essence ",
+      "montant": 20.21,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983435375",
       "date": "2026-11-28",
       "compte": "courant",
@@ -1307,12 +1317,12 @@
       "isPrevision": false
     },
     {
-      "id": "1795983457029",
+      "id": "1795983475532",
       "date": "2026-11-29",
       "compte": "courant",
-      "description": "essence ",
-      "montant": 20.21,
-      "categorie": "📦 Autre",
+      "description": "Repas diplôme ",
+      "montant": 10.18,
+      "categorie": "🛒 Alimentation",
       "type": "debit",
       "isPrevision": false
     }
