@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1795983355436",
+      "date": "2026-11-26",
+      "compte": "courant",
+      "description": "Salaire",
+      "montant": 100,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983245753",
       "date": "2026-11-21",
       "compte": "courant",
@@ -1257,13 +1267,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795983355436",
-      "date": "2026-11-26",
+      "id": "1795983375935",
+      "date": "2026-11-27",
       "compte": "courant",
-      "description": "Salaire",
-      "montant": 100,
+      "description": "Super u",
+      "montant": 8.39,
       "categorie": "📦 Autre",
-      "type": "credit",
+      "type": "debit",
       "isPrevision": false
     }
   ]
