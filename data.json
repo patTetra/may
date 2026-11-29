@@ -31,6 +31,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983288436",
+      "date": "2026-11-21",
+      "compte": "courant",
+      "description": "assurance voiture ",
+      "montant": 60,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983193510",
       "date": "2026-11-20",
       "compte": "courant",
@@ -1217,11 +1227,11 @@
       "isPrevision": false
     },
     {
-      "id": "1795983288436",
+      "id": "1795983302971",
       "date": "2026-11-21",
       "compte": "courant",
-      "description": "assurance voiture ",
-      "montant": 60,
+      "description": "ciné ",
+      "montant": 19,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
