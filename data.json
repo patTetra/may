@@ -2,12 +2,22 @@
   "operations": [
     {
       "id": "1795983193510",
-      "date": "2026-11-29",
+      "date": "2026-11-20",
       "compte": "courant",
       "description": "maman ",
       "montant": 5,
       "categorie": "📦 Autre",
       "type": "credit",
+      "isPrevision": false
+    },
+    {
+      "id": "1795983214111",
+      "date": "2026-11-20",
+      "compte": "courant",
+      "description": "Cadeau papa ",
+      "montant": 16.34,
+      "categorie": "📦 Autre",
+      "type": "debit",
       "isPrevision": false
     },
     {
@@ -1173,16 +1183,6 @@
       "date": "2026-07-25",
       "description": "Sac",
       "montant": 131.65,
-      "type": "debit",
-      "isPrevision": false
-    },
-    {
-      "id": "1795983214111",
-      "date": "2026-11-20",
-      "compte": "courant",
-      "description": "Cadeau papa ",
-      "montant": 16.34,
-      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
