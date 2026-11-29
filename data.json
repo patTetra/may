@@ -151,6 +151,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983564246",
+      "date": "2026-11-21",
+      "compte": "livret",
+      "description": "Sur carte",
+      "montant": 100,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983193510",
       "date": "2026-11-20",
       "compte": "courant",
@@ -1337,8 +1347,8 @@
       "isPrevision": false
     },
     {
-      "id": "1795983564246",
-      "date": "2026-11-21",
+      "id": "1795983584296",
+      "date": "2026-11-26",
       "compte": "livret",
       "description": "Sur carte",
       "montant": 100,
