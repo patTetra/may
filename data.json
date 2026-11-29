@@ -81,6 +81,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983584296",
+      "date": "2026-11-26",
+      "compte": "livret",
+      "description": "Sur carte",
+      "montant": 100,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983245753",
       "date": "2026-11-21",
       "compte": "courant",
@@ -1347,12 +1357,12 @@
       "isPrevision": false
     },
     {
-      "id": "1795983584296",
-      "date": "2026-11-26",
-      "compte": "livret",
-      "description": "Sur carte",
-      "montant": 100,
-      "categorie": "📦 Autre",
+      "id": "1795983994100",
+      "date": "2026-11-27",
+      "compte": "courant",
+      "description": "Cadeau May",
+      "montant": 54.99,
+      "categorie": "🛍️ Shopping",
       "type": "debit",
       "isPrevision": false
     }
