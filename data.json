@@ -41,6 +41,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983302971",
+      "date": "2026-11-21",
+      "compte": "courant",
+      "description": "ciné ",
+      "montant": 19,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983193510",
       "date": "2026-11-20",
       "compte": "courant",
@@ -1227,12 +1237,12 @@
       "isPrevision": false
     },
     {
-      "id": "1795983302971",
+      "id": "1795983322314",
       "date": "2026-11-21",
       "compte": "courant",
-      "description": "ciné ",
-      "montant": 19,
-      "categorie": "📦 Autre",
+      "description": "essence",
+      "montant": 20.06,
+      "categorie": "🚗 Transport",
       "type": "debit",
       "isPrevision": false
     }
