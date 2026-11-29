@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1795983417088",
+      "date": "2026-11-27",
+      "compte": "courant",
+      "description": "amende voiture ",
+      "montant": 45,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983355436",
       "date": "2026-11-26",
       "compte": "courant",
@@ -1287,13 +1297,13 @@
       "isPrevision": false
     },
     {
-      "id": "1795983417088",
-      "date": "2026-11-27",
+      "id": "1795983435375",
+      "date": "2026-11-28",
       "compte": "courant",
-      "description": "amende voiture ",
-      "montant": 45,
+      "description": "remboursement ciné Lily",
+      "montant": 9.5,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
