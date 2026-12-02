@@ -41,6 +41,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796200544361",
+      "date": "2026-12-01",
+      "compte": "courant",
+      "description": "Essence ",
+      "montant": 25.07,
+      "categorie": "🚗 Transport",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983457029",
       "date": "2026-11-29",
       "compte": "courant",
@@ -1417,12 +1427,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796200544361",
+      "id": "1796222061795",
       "date": "2026-12-01",
       "compte": "courant",
-      "description": "Essence ",
-      "montant": 25.07,
-      "categorie": "🚗 Transport",
+      "description": "Salaire",
+      "montant": 110,
+      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
