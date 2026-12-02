@@ -1445,6 +1445,16 @@
       "montant": 131.65,
       "type": "debit",
       "isPrevision": false
+    },
+    {
+      "id": "1796222103265",
+      "date": "2026-12-01",
+      "compte": "courant",
+      "description": "Salaire ",
+      "montant": 13,
+      "categorie": "💼 Revenus",
+      "type": "credit",
+      "isPrevision": false
     }
   ]
 }
