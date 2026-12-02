@@ -67,7 +67,7 @@
       "description": "Salaire",
       "montant": 20,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     },
     {
