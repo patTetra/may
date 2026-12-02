@@ -31,6 +31,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796200530719",
+      "date": "2026-12-01",
+      "compte": "courant",
+      "description": "Glace nutella noel papie et mamie",
+      "montant": 4.57,
+      "categorie": "🛍️ Shopping",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983457029",
       "date": "2026-11-29",
       "compte": "courant",
@@ -1407,12 +1417,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796200530719",
+      "id": "1796200544361",
       "date": "2026-12-01",
       "compte": "courant",
-      "description": "Glace nutella noel papie et mamie",
-      "montant": 4.57,
-      "categorie": "🛍️ Shopping",
+      "description": "Essence ",
+      "montant": 25.07,
+      "categorie": "🚗 Transport",
       "type": "debit",
       "isPrevision": false
     }
