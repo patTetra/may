@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1796200440322",
+      "date": "2026-12-02",
+      "compte": "courant",
+      "description": "Salaire ",
+      "montant": 477.34,
+      "categorie": "💼 Revenus",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983457029",
       "date": "2026-11-29",
       "compte": "courant",
@@ -1377,12 +1387,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796200440322",
+      "id": "1796200474505",
       "date": "2026-12-02",
-      "compte": "courant",
-      "description": "Salaire ",
-      "montant": 477.34,
-      "categorie": "💼 Revenus",
+      "compte": "livret",
+      "description": "Salaire",
+      "montant": 620.34,
+      "categorie": "📦 Autre",
       "type": "credit",
       "isPrevision": false
     }
