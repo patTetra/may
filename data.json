@@ -71,6 +71,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796222103265",
+      "date": "2026-12-01",
+      "compte": "courant",
+      "description": "Salaire ",
+      "montant": 13,
+      "categorie": "💼 Revenus",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983457029",
       "date": "2026-11-29",
       "compte": "courant",
@@ -1447,13 +1457,13 @@
       "isPrevision": false
     },
     {
-      "id": "1796222103265",
-      "date": "2026-12-01",
+      "id": "1796224459102",
+      "date": "2026-12-02",
       "compte": "courant",
-      "description": "Salaire ",
-      "montant": 13,
-      "categorie": "💼 Revenus",
-      "type": "credit",
+      "description": "Dermato",
+      "montant": 9.45,
+      "categorie": "📦 Autre",
+      "type": "debit",
       "isPrevision": false
     }
   ]
