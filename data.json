@@ -11,6 +11,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796200474505",
+      "date": "2026-12-02",
+      "compte": "livret",
+      "description": "Salaire",
+      "montant": 620.34,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983457029",
       "date": "2026-11-29",
       "compte": "courant",
@@ -1387,13 +1397,13 @@
       "isPrevision": false
     },
     {
-      "id": "1796200474505",
-      "date": "2026-12-02",
-      "compte": "livret",
-      "description": "Salaire",
-      "montant": 620.34,
-      "categorie": "📦 Autre",
-      "type": "credit",
+      "id": "1796200508021",
+      "date": "2026-12-01",
+      "compte": "courant",
+      "description": "Piercing May Noel avance",
+      "montant": 108.69,
+      "categorie": "🛍️ Shopping",
+      "type": "debit",
       "isPrevision": false
     }
   ]
