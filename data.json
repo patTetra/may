@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796224459102",
+      "date": "2026-12-02",
+      "compte": "courant",
+      "description": "Dermato",
+      "montant": 9.45,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200508021",
       "date": "2026-12-01",
       "compte": "courant",
@@ -1457,13 +1467,13 @@
       "isPrevision": false
     },
     {
-      "id": "1796224459102",
-      "date": "2026-12-02",
+      "id": "1796454062028",
+      "date": "2026-12-05",
       "compte": "courant",
-      "description": "Dermato",
-      "montant": 9.45,
-      "categorie": "📦 Autre",
-      "type": "debit",
+      "description": "CAF",
+      "montant": 95.88,
+      "categorie": "💼 Revenus",
+      "type": "credit",
       "isPrevision": false
     }
   ]
