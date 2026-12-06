@@ -31,6 +31,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796567529841",
+      "date": "2026-12-04",
+      "compte": "courant",
+      "description": "Super U",
+      "montant": 3.71,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1497,12 +1507,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796567529841",
+      "id": "1796567564117",
       "date": "2026-12-04",
       "compte": "courant",
-      "description": "Super U",
-      "montant": 3.71,
-      "categorie": "🛒 Alimentation",
+      "description": "Cadeaux enfants (livre noël)",
+      "montant": 9.78,
+      "categorie": "🎉 Loisirs",
       "type": "debit",
       "isPrevision": false
     }
