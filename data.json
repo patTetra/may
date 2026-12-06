@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796567491644",
+      "date": "2026-12-05",
+      "compte": "courant",
+      "description": "De Le Claire",
+      "montant": 19.5,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1487,12 +1497,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796567491644",
-      "date": "2026-12-05",
+      "id": "1796567529841",
+      "date": "2026-12-04",
       "compte": "courant",
-      "description": "De Le Claire",
-      "montant": 19.5,
-      "categorie": "📦 Autre",
+      "description": "Super U",
+      "montant": 3.71,
+      "categorie": "🛒 Alimentation",
       "type": "debit",
       "isPrevision": false
     }
