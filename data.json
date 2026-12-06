@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1796454062028",
+      "date": "2026-12-05",
+      "compte": "courant",
+      "description": "CAF",
+      "montant": 95.88,
+      "categorie": "💼 Revenus",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1467,13 +1477,13 @@
       "isPrevision": false
     },
     {
-      "id": "1796454062028",
+      "id": "1796567462078",
       "date": "2026-12-05",
       "compte": "courant",
-      "description": "CAF",
-      "montant": 95.88,
-      "categorie": "💼 Revenus",
-      "type": "credit",
+      "description": "Banane",
+      "montant": 2.45,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
       "isPrevision": false
     }
   ]
