@@ -41,6 +41,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796567564117",
+      "date": "2026-12-04",
+      "compte": "courant",
+      "description": "Cadeaux enfants (livre noël)",
+      "montant": 9.78,
+      "categorie": "🎉 Loisirs",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1507,12 +1517,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796567564117",
+      "id": "1796567587954",
       "date": "2026-12-04",
       "compte": "courant",
-      "description": "Cadeaux enfants (livre noël)",
-      "montant": 9.78,
-      "categorie": "🎉 Loisirs",
+      "description": "Pharmacie ",
+      "montant": 11.8,
+      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
