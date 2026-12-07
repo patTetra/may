@@ -51,6 +51,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796567587954",
+      "date": "2026-12-04",
+      "compte": "courant",
+      "description": "Pharmacie ",
+      "montant": 11.8,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1517,12 +1527,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796567587954",
-      "date": "2026-12-04",
+      "id": "1796669305249",
+      "date": "2026-12-07",
       "compte": "courant",
-      "description": "Pharmacie ",
-      "montant": 11.8,
-      "categorie": "📦 Autre",
+      "description": "Courses",
+      "montant": 103.22,
+      "categorie": "🛒 Alimentation",
       "type": "debit",
       "isPrevision": false
     }
