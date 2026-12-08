@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1796669305249",
+      "date": "2026-12-07",
+      "compte": "courant",
+      "description": "Courses",
+      "montant": 103.22,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796454062028",
       "date": "2026-12-05",
       "compte": "courant",
@@ -1527,12 +1537,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796669305249",
-      "date": "2026-12-07",
+      "id": "1796769904077",
+      "date": "2026-12-08",
       "compte": "courant",
-      "description": "Courses",
-      "montant": 103.22,
-      "categorie": "🛒 Alimentation",
+      "description": "Formation ",
+      "montant": 109,
+      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
