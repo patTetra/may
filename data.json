@@ -11,6 +11,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796935621117",
+      "date": "2026-12-09",
+      "compte": "courant",
+      "description": "Mousse au chocolat ",
+      "montant": 7.26,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796769904077",
       "date": "2026-12-08",
       "compte": "courant",
@@ -1557,11 +1567,11 @@
       "isPrevision": false
     },
     {
-      "id": "1796935621117",
+      "id": "1796935637756",
       "date": "2026-12-09",
       "compte": "courant",
-      "description": "Mousse au chocolat ",
-      "montant": 7.26,
+      "description": "Gants pour ongles",
+      "montant": 3.27,
       "categorie": "🛒 Alimentation",
       "type": "debit",
       "isPrevision": false
