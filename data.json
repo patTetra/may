@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1796935637756",
+      "date": "2026-12-09",
+      "compte": "courant",
+      "description": "Gants pour ongles",
+      "montant": 3.27,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796769904077",
       "date": "2026-12-08",
       "compte": "courant",
@@ -1567,12 +1577,12 @@
       "isPrevision": false
     },
     {
-      "id": "1796935637756",
-      "date": "2026-12-09",
+      "id": "1796935659168",
+      "date": "2026-12-10",
       "compte": "courant",
-      "description": "Gants pour ongles",
-      "montant": 3.27,
-      "categorie": "🛒 Alimentation",
+      "description": "Essence ",
+      "montant": 40.13,
+      "categorie": "🚗 Transport",
       "type": "debit",
       "isPrevision": false
     }
