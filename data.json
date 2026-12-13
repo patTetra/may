@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797178001707",
+      "date": "2026-12-12",
+      "compte": "courant",
+      "description": "Goûter ",
+      "montant": 0.9,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796935659168",
       "date": "2026-12-10",
       "compte": "courant",
@@ -1607,11 +1617,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797178001707",
-      "date": "2026-12-12",
+      "id": "1797178037450",
+      "date": "2026-12-11",
       "compte": "courant",
       "description": "Goûter ",
-      "montant": 0.9,
+      "montant": 1.7,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
