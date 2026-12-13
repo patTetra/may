@@ -11,6 +11,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797177985146",
+      "date": "2026-12-12",
+      "compte": "courant",
+      "description": "Course ",
+      "montant": 2.06,
+      "categorie": "🛒 Alimentation",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796935659168",
       "date": "2026-12-10",
       "compte": "courant",
@@ -1597,12 +1607,12 @@
       "isPrevision": false
     },
     {
-      "id": "1797177985146",
+      "id": "1797178001707",
       "date": "2026-12-12",
       "compte": "courant",
-      "description": "Course ",
-      "montant": 2.06,
-      "categorie": "🛒 Alimentation",
+      "description": "Goûter ",
+      "montant": 0.9,
+      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
