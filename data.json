@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1797177968116",
+      "date": "2026-12-13",
+      "compte": "courant",
+      "description": "Spotify",
+      "montant": 7.07,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796935659168",
       "date": "2026-12-10",
       "compte": "courant",
@@ -1587,12 +1597,12 @@
       "isPrevision": false
     },
     {
-      "id": "1797177968116",
-      "date": "2026-12-13",
+      "id": "1797177985146",
+      "date": "2026-12-12",
       "compte": "courant",
-      "description": "Spotify",
-      "montant": 7.07,
-      "categorie": "📦 Autre",
+      "description": "Course ",
+      "montant": 2.06,
+      "categorie": "🛒 Alimentation",
       "type": "debit",
       "isPrevision": false
     }
