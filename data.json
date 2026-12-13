@@ -31,6 +31,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797178037450",
+      "date": "2026-12-11",
+      "compte": "courant",
+      "description": "Goûter ",
+      "montant": 1.7,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796935659168",
       "date": "2026-12-10",
       "compte": "courant",
@@ -1617,12 +1627,12 @@
       "isPrevision": false
     },
     {
-      "id": "1797178037450",
-      "date": "2026-12-11",
+      "id": "1797180873514",
+      "date": "2026-12-13",
       "compte": "courant",
-      "description": "Goûter ",
-      "montant": 1.7,
-      "categorie": "📦 Autre",
+      "description": "BK",
+      "montant": 28.8,
+      "categorie": "🎉 Loisirs",
       "type": "debit",
       "isPrevision": false
     }
