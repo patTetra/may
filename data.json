@@ -801,6 +801,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210696420",
+      "date": "2026-11-05",
+      "compte": "courant",
+      "description": "KFC",
+      "montant": 14.85,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1794230206166",
       "date": "2026-11-04",
       "compte": "courant",
@@ -1777,11 +1787,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797210696420",
+      "id": "1797210727980",
       "date": "2026-11-05",
       "compte": "courant",
-      "description": "KFC",
-      "montant": 14.85,
+      "description": "?",
+      "montant": 4.98,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
