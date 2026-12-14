@@ -11,6 +11,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797180873514",
+      "date": "2026-12-13",
+      "compte": "courant",
+      "description": "BK",
+      "montant": 28.8,
+      "categorie": "🎉 Loisirs",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1797177985146",
       "date": "2026-12-12",
       "compte": "courant",
@@ -1627,12 +1637,12 @@
       "isPrevision": false
     },
     {
-      "id": "1797180873514",
-      "date": "2026-12-13",
+      "id": "1797209375726",
+      "date": "2026-12-03",
       "compte": "courant",
-      "description": "BK",
-      "montant": 28.8,
-      "categorie": "🎉 Loisirs",
+      "description": "Salon de Zoé ",
+      "montant": 70,
+      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
