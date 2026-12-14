@@ -371,6 +371,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797209633305",
+      "date": "2026-11-28",
+      "compte": "courant",
+      "description": "Flavie ",
+      "montant": 8,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1795983375935",
       "date": "2026-11-27",
       "compte": "courant",
@@ -1693,16 +1703,6 @@
       "date": "2026-07-25",
       "description": "Sac",
       "montant": 131.65,
-      "type": "debit",
-      "isPrevision": false
-    },
-    {
-      "id": "1797209633305",
-      "date": "2026-11-28",
-      "compte": "courant",
-      "description": "Flavie ",
-      "montant": 8,
-      "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
     }
