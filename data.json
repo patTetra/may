@@ -31,6 +31,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797209596161",
+      "date": "2026-12-14",
+      "compte": "courant",
+      "description": "Ongles maman ",
+      "montant": 25.37,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1797177968116",
       "date": "2026-12-13",
       "compte": "courant",
@@ -1687,13 +1697,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797209596161",
-      "date": "2026-12-14",
+      "id": "1797209633305",
+      "date": "2026-11-28",
       "compte": "courant",
-      "description": "Ongles maman ",
-      "montant": 25.37,
+      "description": "Flavie ",
+      "montant": 8,
       "categorie": "📦 Autre",
-      "type": "credit",
+      "type": "debit",
       "isPrevision": false
     }
   ]
