@@ -811,6 +811,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210727980",
+      "date": "2026-11-05",
+      "compte": "courant",
+      "description": "?",
+      "montant": 4.98,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1794230206166",
       "date": "2026-11-04",
       "compte": "courant",
@@ -1787,13 +1797,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797210727980",
-      "date": "2026-11-05",
+      "id": "1797211046755",
+      "date": "2026-12-14",
       "compte": "courant",
-      "description": "?",
-      "montant": 4.98,
-      "categorie": "📦 Autre",
-      "type": "debit",
+      "description": "Salaire",
+      "montant": 100,
+      "categorie": "💼 Revenus",
+      "type": "credit",
       "isPrevision": false
     }
   ]
