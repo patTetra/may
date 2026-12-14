@@ -781,6 +781,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210617765",
+      "date": "2026-11-05",
+      "compte": "courant",
+      "description": "Remboursement maman",
+      "montant": 5.24,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1794230206166",
       "date": "2026-11-04",
       "compte": "courant",
@@ -1757,13 +1767,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797210617765",
+      "id": "1797210672362",
       "date": "2026-11-05",
       "compte": "courant",
-      "description": "Remboursement maman",
-      "montant": 5.24,
+      "description": "Dermato",
+      "montant": 9.45,
       "categorie": "📦 Autre",
-      "type": "credit",
+      "type": "debit",
       "isPrevision": false
     }
   ]
