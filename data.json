@@ -791,6 +791,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210489871",
+      "date": "2026-11-03",
+      "compte": "courant",
+      "description": "Moi",
+      "montant": 25,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1794414522203",
       "date": "2026-11-02",
       "compte": "livret",
@@ -1717,11 +1727,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797210489871",
+      "id": "1797210506992",
       "date": "2026-11-03",
       "compte": "courant",
-      "description": "Moi",
-      "montant": 25,
+      "description": "papa",
+      "montant": 9,
       "categorie": "📦 Autre",
       "type": "credit",
       "isPrevision": false
