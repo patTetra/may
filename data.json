@@ -791,6 +791,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210522141",
+      "date": "2026-11-04",
+      "compte": "courant",
+      "description": "Salaire",
+      "montant": 100,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1797210489871",
       "date": "2026-11-03",
       "compte": "courant",
@@ -1737,13 +1747,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797210522141",
-      "date": "2026-11-04",
+      "id": "1797210599387",
+      "date": "2026-11-05",
       "compte": "courant",
-      "description": "Salaire",
-      "montant": 100,
+      "description": "Course Leclerc ",
+      "montant": 5.24,
       "categorie": "📦 Autre",
-      "type": "credit",
+      "type": "debit",
       "isPrevision": false
     }
   ]
