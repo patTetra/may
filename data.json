@@ -21,6 +21,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797209582890",
+      "date": "2026-12-14",
+      "compte": "courant",
+      "description": "Mutuelle",
+      "montant": 9.45,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1797177968116",
       "date": "2026-12-13",
       "compte": "courant",
@@ -1677,11 +1687,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797209582890",
+      "id": "1797209596161",
       "date": "2026-12-14",
       "compte": "courant",
-      "description": "Mutuelle",
-      "montant": 9.45,
+      "description": "Ongles maman ",
+      "montant": 25.37,
       "categorie": "📦 Autre",
       "type": "credit",
       "isPrevision": false
