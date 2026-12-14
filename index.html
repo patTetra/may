@@ -271,6 +271,7 @@
       touch-action: manipulation; -webkit-tap-highlight-color: transparent;
     }
     .key-btn:active { background: #334155; }
+    .pin-forgot { margin-top: 28px; background: none; border: none; color: #94a3b8; font-size: 0.85rem; text-decoration: underline; cursor: pointer; }
 
     /* Bandeau d'état de l'enregistrement */
     #toast {
@@ -292,7 +293,7 @@
   <!-- ÉCRAN DE VERROUILLAGE -->
   <div id="lockScreen" style="display: none;">
     <h2>🔒 Mes Comptes</h2>
-    <p style="color: #94a3b8; font-size: 0.9rem;">Entrez votre code PIN pour déchiffrer</p>
+    <p style="color: #94a3b8; font-size: 0.9rem;">Entrez votre code PIN</p>
     <div class="pin-dots">
       <div class="dot" id="dot1"></div>
       <div class="dot" id="dot2"></div>
@@ -313,6 +314,7 @@
       <button class="key-btn" onclick="pressPin('0')">0</button>
       <button class="key-btn" onclick="clearPin()">⌫</button>
     </div>
+    <button type="button" class="pin-forgot" onclick="pinOublie()">Code PIN oublié ?</button>
   </div>
 
   <div id="toast"></div>
@@ -513,8 +515,8 @@
       </div>
 
       <div class="form-group">
-        <label>Code PIN (4 chiffres) - *Clé de chiffrement*</label>
-        <input type="password" id="appPin" maxlength="4" placeholder="Requis pour déchiffrer" class="form-control" autocomplete="current-password">
+        <label>Code PIN de verrouillage (4 chiffres)</label>
+        <input type="password" id="appPin" maxlength="4" placeholder="Laisser vide pour désactiver" class="form-control" autocomplete="current-password">
       </div>
 
       <button type="button" class="btn-secondary" id="btnFaceId" style="width:100%; margin-bottom:10px; display:none;" onclick="basculerFaceId()">🙂 Activer Face ID</button>
@@ -573,22 +575,7 @@
       );
     }
 
-    async function encryptData(text, pin) {
-      if (!pin) return text;
-      const key = await getKey(pin);
-      const iv = crypto.getRandomValues(new Uint8Array(12));
-      const encoded = new TextEncoder().encode(text);
-      const ciphertext = await crypto.subtle.encrypt({ name: "AES-GCM", iv: iv }, key, encoded);
-      const combined = new Uint8Array(iv.length + ciphertext.byteLength);
-      combined.set(iv, 0);
-      combined.set(new Uint8Array(ciphertext), iv.length);
-      let bin = '';
-      for (let i = 0; i < combined.length; i += 8192) {
-        bin += String.fromCharCode.apply(null, combined.subarray(i, i + 8192));
-      }
-      return btoa(bin);
-    }
-
+    // Lecture de l'ancien format chiffré (les données sont désormais enregistrées en clair)
     async function decryptData(cipherBase64, pin) {
       if (!pin) return cipherBase64;
       try {
@@ -694,6 +681,26 @@
       for (let i = 1; i <= 4; i++) {
         document.getElementById(`dot${i}`).className = `dot ${i <= enteredPin.length ? 'filled' : ''}`;
       }
+    }
+
+    // Code PIN oublié : le token GitHub (connu du propriétaire) permet de le réinitialiser
+    async function pinOublie() {
+      const token = localStorage.getItem('gh_token');
+      if (token) {
+        const saisie = prompt("Pour réinitialiser le code PIN, colle ici le token GitHub (Personal Access Token) :");
+        if (saisie === null) return;
+        if (saisie.trim() !== token) return alert("Token incorrect.");
+      } else if (!confirm("Réinitialiser le code PIN ?")) {
+        return;
+      }
+      const np = prompt("Choisis un nouveau code PIN (4 chiffres), ou laisse vide pour désactiver le verrou :");
+      if (np === null) return;
+      const v = np.trim();
+      if (v && !/^\d{4}$/.test(v)) return alert("Le code PIN doit contenir exactement 4 chiffres. Rien n'a été modifié.");
+      if (v) localStorage.setItem('app_pin', v); else localStorage.removeItem('app_pin');
+      document.getElementById('lockScreen').style.display = 'none';
+      clearPin();
+      await chargerDonnees();
     }
 
     function selectAccountView(view) {
@@ -919,10 +926,19 @@
         let content = decodeURIComponent(escape(atob(file.content)));
 
         const pin = localStorage.getItem('app_pin');
+        let anciennementChiffre = false;
 
-        if (pin && pin.length === 4 && !content.trim().startsWith('{')) {
+        if (!content.trim().startsWith('{')) {
+          // ancien format chiffré par le code PIN
+          if (!(pin && pin.length === 4)) {
+            setSyncStatus('red');
+            alert("Ces données sont encore chiffrées avec l'ancien code PIN : saisis-le dans les réglages ⚙️ pour les relire (elles seront ensuite enregistrées sans chiffrement).");
+            ouvrirConfig();
+            return;
+          }
           try {
             content = await decryptData(content, pin);
+            anciennementChiffre = true;
           } catch(err) {
             setSyncStatus('red');
             alert("Erreur de déchiffrement. Vérifiez votre code PIN.");
@@ -935,6 +951,7 @@
         if (!rawData.chargesFixes) rawData.chargesFixes = [];
         setSyncStatus('green');
         afficherDonnees();
+        if (anciennementChiffre) pushToGitHub("Données enregistrées sans chiffrement");
       } catch (e) {
         setSyncStatus('red');
         console.error(e);
@@ -1381,12 +1398,7 @@
       }
       const fileData = await getRes.json();
 
-      let textJSON = JSON.stringify(rawData);
-      const pin = localStorage.getItem('app_pin');
-
-      if (pin && pin.length === 4) {
-        textJSON = await encryptData(textJSON, pin);
-      }
+      const textJSON = JSON.stringify(rawData);
 
       const contentBase64 = btoa(unescape(encodeURIComponent(textJSON)));
 
