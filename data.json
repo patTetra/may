@@ -171,6 +171,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797209434513",
+      "date": "2026-12-04",
+      "compte": "courant",
+      "description": "Gouter",
+      "montant": 1.25,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1797209375726",
       "date": "2026-12-03",
       "compte": "courant",
@@ -1647,13 +1657,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797209434513",
-      "date": "2026-12-04",
+      "id": "1797209550029",
+      "date": "2026-12-14",
       "compte": "courant",
-      "description": "Gouter",
-      "montant": 1.25,
+      "description": "Ongles Sassou",
+      "montant": 5,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
