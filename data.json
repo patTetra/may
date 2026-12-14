@@ -41,6 +41,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797211046755",
+      "date": "2026-12-14",
+      "compte": "courant",
+      "description": "Salaire",
+      "montant": 100,
+      "categorie": "💼 Revenus",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1797177968116",
       "date": "2026-12-13",
       "compte": "courant",
@@ -1797,13 +1807,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797211046755",
+      "id": "1797252688538",
       "date": "2026-12-14",
-      "compte": "courant",
-      "description": "Salaire",
+      "compte": "livret",
+      "description": "Vers carte ",
       "montant": 100,
-      "categorie": "💼 Revenus",
-      "type": "credit",
+      "categorie": "📦 Autre",
+      "type": "debit",
       "isPrevision": false
     }
   ]
