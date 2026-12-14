@@ -1705,6 +1705,16 @@
       "montant": 131.65,
       "type": "debit",
       "isPrevision": false
+    },
+    {
+      "id": "1797210466291",
+      "date": "2026-11-02",
+      "compte": "courant",
+      "description": "maman ",
+      "montant": 9.14,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
     }
   ]
 }
