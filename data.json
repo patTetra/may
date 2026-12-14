@@ -771,6 +771,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797210599387",
+      "date": "2026-11-05",
+      "compte": "courant",
+      "description": "Course Leclerc ",
+      "montant": 5.24,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1794230206166",
       "date": "2026-11-04",
       "compte": "courant",
@@ -1747,13 +1757,13 @@
       "isPrevision": false
     },
     {
-      "id": "1797210599387",
+      "id": "1797210617765",
       "date": "2026-11-05",
       "compte": "courant",
-      "description": "Course Leclerc ",
+      "description": "Remboursement maman",
       "montant": 5.24,
       "categorie": "📦 Autre",
-      "type": "debit",
+      "type": "credit",
       "isPrevision": false
     }
   ]
