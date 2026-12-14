@@ -171,6 +171,16 @@
       "isPrevision": false
     },
     {
+      "id": "1797209375726",
+      "date": "2026-12-03",
+      "compte": "courant",
+      "description": "Salon de Zoé ",
+      "montant": 70,
+      "categorie": "📦 Autre",
+      "type": "debit",
+      "isPrevision": false
+    },
+    {
       "id": "1796200440322",
       "date": "2026-12-02",
       "compte": "courant",
@@ -1637,11 +1647,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797209375726",
-      "date": "2026-12-03",
+      "id": "1797209434513",
+      "date": "2026-12-04",
       "compte": "courant",
-      "description": "Salon de Zoé ",
-      "montant": 70,
+      "description": "Gouter",
+      "montant": 1.25,
       "categorie": "📦 Autre",
       "type": "debit",
       "isPrevision": false
