@@ -1,6 +1,16 @@
 {
   "operations": [
     {
+      "id": "1797209550029",
+      "date": "2026-12-14",
+      "compte": "courant",
+      "description": "Ongles Sassou",
+      "montant": 5,
+      "categorie": "📦 Autre",
+      "type": "credit",
+      "isPrevision": false
+    },
+    {
       "id": "1797177968116",
       "date": "2026-12-13",
       "compte": "courant",
@@ -1657,11 +1667,11 @@
       "isPrevision": false
     },
     {
-      "id": "1797209550029",
+      "id": "1797209567654",
       "date": "2026-12-14",
       "compte": "courant",
-      "description": "Ongles Sassou",
-      "montant": 5,
+      "description": "Papa bijou ",
+      "montant": 50,
       "categorie": "📦 Autre",
       "type": "credit",
       "isPrevision": false
